@@ -90,6 +90,10 @@ Quatorze éléments. Ceux à faible risque utiles à tous sont précochés ; auc
 | [fingerprint-login](docs/components/fingerprint-login.md) | Connexion, déverrouillage et `sudo` par empreinte ; le mot de passe reste valable | **élevé** |
 | [boot-splash](docs/components/boot-splash.md) | Le logo du micrologiciel reste affiché de l'allumage à l'écran de connexion | **élevé** |
 
+Pas encore dans le kit : l'agent de session EC (charge adaptative, réveil par mouvement) et le démon dark-resume
+(réveil pour les notifications pendant la veille). Ils exigent un micrologiciel EC et un GNOME Shell patchés, non
+publiés : ils ne serviraient à personne d'autre.
+
 Chaque page d'élément a les mêmes quatre parties : contexte, ce qui change, comment vérifier, comment revenir en
 arrière.
 

@@ -88,6 +88,10 @@ Fourteen components. Low-risk ones that make sense for everyone are preselected;
 | [fingerprint-login](docs/components/fingerprint-login.md) | Log in, unlock and approve `sudo` with a finger; the password keeps working | **high** |
 | [boot-splash](docs/components/boot-splash.md) | The firmware logo stays on screen from power-on to the login screen | **high** |
 
+Not in the kit yet: the EC session agent (adaptive charge, motion wake) and the dark-resume daemon (wake for
+notifications while asleep). They need a patched EC firmware and a patched GNOME Shell that are not published, so
+they would not work for anyone else.
+
 Every component page has the same four parts: background, what changes, how to check it, how to roll it back.
 
 ## Before you start
