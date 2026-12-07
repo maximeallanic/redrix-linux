@@ -67,6 +67,15 @@ Ensuite, à tout moment :
 ./uninstall.sh camera          # retirer un élément (ce qui en dépend est proposé aussi)
 ```
 
+<p align="center">
+  <img src="docs/assets/install-demo.svg" width="900"
+       alt="Enregistrement de terminal de ./install.sh --list, qui liste les quatorze composants avec leur risque et leur état, puis de ./install.sh --dry-run haptics, qui affiche le plan et chaque commande qu'il lancerait, en root ou en utilisateur, sans rien changer.">
+</p>
+
+*Sortie réelle de ces deux commandes en lecture seule sur la machine testée (chemins du dossier personnel abrégés en
+`~`, fichiers du kit en `<kit>`). Enregistrement : [install-demo.cast](docs/assets/install-demo.cast)
+(`asciinema play`), produit par [make-install-demo.sh](docs/assets/make-install-demo.sh).*
+
 Tous les détails : [docs/installation.md](docs/installation.md).
 
 ## Ce que vous pouvez installer

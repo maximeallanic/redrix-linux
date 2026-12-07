@@ -65,6 +65,15 @@ Then, at any time:
 ./uninstall.sh camera          # undo one component (what depends on it is offered too)
 ```
 
+<p align="center">
+  <img src="docs/assets/install-demo.svg" width="900"
+       alt="Terminal recording of ./install.sh --list, which prints the fourteen components with their risk and status, then ./install.sh --dry-run haptics, which prints the plan and every command it would run, as root or as the user, and changes nothing.">
+</p>
+
+*Real output of the two read-only commands on the tested machine (home paths shortened to `~`, the kit's own files to
+`<kit>`). Recording: [install-demo.cast](docs/assets/install-demo.cast) (`asciinema play`), made by
+[make-install-demo.sh](docs/assets/make-install-demo.sh).*
+
 Full details: [docs/installation.md](docs/installation.md).
 
 ## What you can install
